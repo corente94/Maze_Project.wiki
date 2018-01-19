@@ -4,7 +4,7 @@ J'ai réussi a faire en sorte qu'un projet test sous unity soit uploader sur git
 Le tuto que j'ai utilisé pour sa est celui-ci : 
 [Video](https://youtu.be/qpXxcvS-g3g)
 
-Il explique grosse modo le principe : 
+Il explique grosso modo le principe : 
 * installer github desktop 
                                       
 * bien choisir les fichier ou sont stocker les fichier du projet unity et ceux qu'on 
