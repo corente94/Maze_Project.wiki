@@ -12,6 +12,6 @@ Il explique grosso modo le principe :
 
 Je vais chercher à savoir comment héberger le site web sur github.
 
-En attendant le mémé gars fait une série d'une dizaine de vidéo assez claire (en anglais) sur la création d'un jeu basique donc si vous voulez aller voir sa c'est ici : [Tutos](https://www.youtube.com/watch?v=j48LtUkZRjU&list=PLPV2KyIb3jR5QFsefuO2RlAgWEz6EvVi6)
+En attendant le même gars fait une série d'une dizaine de vidéo assez claire (en anglais) sur la création d'un jeu basique donc si vous voulez aller voir sa c'est ici : [Tutos](https://www.youtube.com/watch?v=j48LtUkZRjU&list=PLPV2KyIb3jR5QFsefuO2RlAgWEz6EvVi6)
 
 Corentin
